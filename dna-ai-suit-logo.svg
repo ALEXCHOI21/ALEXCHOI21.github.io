@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
-  <title id="title">DNA AI SUIT 로고 F — 맞춰지는 인터페이스</title>
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">DNA AI SUITE 로고 F — 맞춰지는 인터페이스</title>
   <desc id="desc">사용자 중심점에 네 개의 기능 레이어가 맞춰지는 모습을 표현한 로고</desc>
   <rect width="1200" height="360" fill="none"/>
   <g transform="translate(78 61)" fill="none" stroke-linecap="round">
@@ -9,6 +9,6 @@
     <circle cx="118" cy="119" r="24" fill="#F2E4C8" stroke="none"/>
   </g>
   <text x="366" y="159" font-family="Arial, Helvetica, sans-serif" font-size="77" font-weight="700" letter-spacing="-5" fill="#10264A">DNA AI</text>
-  <text x="369" y="238" font-family="Arial, Helvetica, sans-serif" font-size="67" font-weight="700" letter-spacing="17" fill="#102A55">SUIT</text>
+  <text x="369" y="238" font-family="Arial, Helvetica, sans-serif" font-size="67" font-weight="700" letter-spacing="17" fill="#102A55">SUITE</text>
   <text x="811" y="233" font-family="'Noto Sans KR', Arial, sans-serif" font-size="22" fill="#C19B50">나에게 맞춰지는 개인 비서</text>
 </svg>
