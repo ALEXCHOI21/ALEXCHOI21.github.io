@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>둔산양식당 | 대전 둔산동 10년 미식 헤리티지 프리미엄 양갈비 다이닝</title>
+  <meta name="description" content="대전 서구 둔산동 프리미엄 양갈비 다이닝 둔산양식당. 10개월 미만 항공직송 냉장 양고기, 전담 스태프 1:1 참숯 백탄 그릴링, 12인 단독 프라이빗 룸 및 2시간 무료 주차 지원." />
+  <meta property="og:title" content="둔산양식당 | 대전 둔산동 프리미엄 양갈비 다이닝" />
+  <meta property="og:description" content="10개월 미만 어린 양의 진짜 육즙, 재즈 LP가 흐르는 12인 프라이빗 룸. 네이버 실시간 예약 및 카카오톡 1:1 상담." />
+  <meta property="og:type" content="restaurant" />
+  <link rel="canonical" href="https://dnaai.co.kr/yangsikdang/" />
+  <!-- Brave Search Webmaster Verification (등록 시 토큰 입력) -->
+  <!-- <meta name="brave-search-verification" content="BRAVE_VERIFICATION_TOKEN" /> -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" rel="stylesheet" />
+
+  <!-- AI-GEO Engine: Schema.org Restaurant & FAQPage JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "둔산양식당",
+    "description": "10개월 미만 프리미엄 냉장 항공직송 양고기만을 사용하며, 참숯 백탄 화로에서 전담 스태프가 직접 구워주는 대전 둔산동 프리미엄 양갈비 다이닝",
+    "servesCuisine": ["양갈비", "프렌치랙", "프리미엄 양고기 다이닝"],
+    "priceRange": "₩₩₩",
+    "telephone": "042-486-8883",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "둔산중로46번길 22, 2층",
+      "addressLocality": "서구",
+      "addressRegion": "대전광역시",
+      "addressCountry": "KR"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "opens": "17:00",
+        "closes": "23:00"
+      }
+    ],
+    "amenityFeature": [
+      { "@type": "LocationFeatureSpecification", "name": "12인 단독 프라이빗 룸", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "건물 자체 주차장 2시간 무료 지원", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "전담 스태프 1:1 그릴링 서비스", "value": true }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "양고기 특유의 잡내가 안 나나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "10개월 미만 어린 양(Lamb) 냉장 원육만 사용하여 잡내가 전혀 없고 소고기 안심처럼 부드럽습니다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "직접 구워주시나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "네, 숙련된 전담 스태프가 참숯 백탄 화로에서 가장 맛있는 미디엄 레어 굽기로 100% 직접 구워드립니다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "프라이빗 룸 예약 및 주차는 어떻게 하나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "12인 단독 프라이빗 룸을 보유하고 있으며 4인 이상 세트 주문 시 우선 배정됩니다. 건물 자체 주차장 2시간 무료 지원이 가능합니다."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg-dark: #141210;
+      --bg-dark-card: #1E1B18;
+      --bg-cream: #FAF9F6;
+      --accent: #F2C97D;
+      --accent-dark: #D49B38;
+      --text-dark: #1E1B18;
+      --text-muted: #57534E;
+      --border-light: #E7E5E4;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg-cream);
+      color: var(--text-dark);
+      line-height: 1.6;
+      letter-spacing: -0.025em;
+    }
+
+    /* Header */
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      background: rgba(20, 18, 16, 0.88);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(242, 201, 125, 0.2);
+      padding: 14px 24px;
+    }
+
+    .nav-inner {
+      max-width: 1140px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      color: #FFFFFF;
+      font-size: 1.25rem;
+      font-weight: 800;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .logo span { color: var(--accent); font-size: 0.78rem; font-weight: 600; border: 1px solid rgba(242, 201, 125, 0.4); padding: 2px 8px; border-radius: 999px; }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .nav-links a {
+      color: #D6D3D1;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover { color: var(--accent); }
+
+    .nav-cta {
+      background: var(--accent);
+      color: #141210 !important;
+      padding: 8px 18px;
+      border-radius: 8px;
+      font-weight: 800 !important;
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      min-height: 92vh;
+      display: flex;
+      align-items: center;
+      background: var(--bg-dark);
+      color: #FFFFFF;
+      overflow: hidden;
+      padding-top: 70px;
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.48;
+    }
+
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, rgba(20, 18, 16, 0.94) 0%, rgba(20, 18, 16, 0.72) 55%, rgba(20, 18, 16, 0.35) 100%);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 40px 24px;
+      width: 100%;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: rgba(242, 201, 125, 0.15);
+      border: 1px solid rgba(242, 201, 125, 0.45);
+      color: var(--accent);
+      font-size: 0.85rem;
+      font-weight: 700;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.1rem, 4.5vw, 3.4rem);
+      font-weight: 800;
+      line-height: 1.22;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 span { color: var(--accent); }
+
+    .hero p {
+      font-size: 1.08rem;
+      color: #E7E5E4;
+      max-width: 600px;
+      margin-bottom: 30px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #141210;
+      padding: 14px 28px;
+      border-radius: 10px;
+      font-weight: 800;
+      text-decoration: none;
+      font-size: 1rem;
+      transition: transform 0.2s;
+    }
+
+    .btn-primary:hover { transform: translateY(-2px); }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      color: #FFFFFF;
+      padding: 14px 24px;
+      border-radius: 10px;
+      font-weight: 700;
+      text-decoration: none;
+      font-size: 1rem;
+    }
+
+    /* Sections */
+    .section {
+      padding: 80px 24px;
+      max-width: 1140px;
+      margin: 0 auto;
+    }
+
+    .section-dark {
+      background: var(--bg-dark);
+      color: #FFFFFF;
+      max-width: 100%;
+    }
+
+    .section-dark-inner {
+      max-width: 1140px;
+      margin: 0 auto;
+    }
+
+    .sec-kicker {
+      color: var(--accent-dark);
+      font-size: 0.85rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      margin-bottom: 6px;
+    }
+
+    .section-dark .sec-kicker { color: var(--accent); }
+
+    .sec-title {
+      font-size: 2rem;
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+
+    .sec-desc {
+      color: var(--text-muted);
+      font-size: 1.02rem;
+      margin-bottom: 36px;
+      max-width: 680px;
+    }
+
+    .section-dark .sec-desc { color: #A8A29E; }
+
+    /* 3 Principles */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #FFFFFF;
+      border: 1px solid var(--border-light);
+      border-radius: 16px;
+      padding: 28px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+    }
+
+    .card-num {
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: var(--accent-dark);
+      margin-bottom: 8px;
+    }
+
+    .card h3 {
+      font-size: 1.2rem;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      color: var(--text-muted);
+      font-size: 0.94rem;
+    }
+
+    /* Menu Showcase */
+    .menu-card {
+      background: var(--bg-dark-card);
+      border: 1px solid rgba(242, 201, 125, 0.2);
+      border-radius: 16px;
+      overflow: hidden;
+    }
+
+    .menu-card img {
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+    }
+
+    .menu-body { padding: 22px; }
+    .menu-price { color: var(--accent); font-weight: 800; font-size: 1.05rem; margin-bottom: 6px; }
+    .menu-body h3 { font-size: 1.2rem; font-weight: 800; margin-bottom: 8px; }
+    .menu-body p { color: #D6D3D1; font-size: 0.9rem; }
+
+    /* Space & Room */
+    .space-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+
+    .space-card {
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--border-light);
+      background: #FFFFFF;
+    }
+
+    .space-card img {
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+    }
+
+    .space-body { padding: 24px; }
+    .space-body h3 { font-size: 1.25rem; font-weight: 800; margin-bottom: 8px; }
+    .space-body p { color: var(--text-muted); font-size: 0.94rem; }
+
+    /* Info & FAQ */
+    .info-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+
+    .faq-item {
+      border-bottom: 1px solid var(--border-light);
+      padding: 16px 0;
+    }
+
+    .faq-item:last-child { border-bottom: none; }
+    .faq-q { font-weight: 800; font-size: 1rem; margin-bottom: 6px; color: var(--text-dark); }
+    .faq-a { color: var(--text-muted); font-size: 0.92rem; }
+
+    /* Footer */
+    footer {
+      background: #0F0E0D;
+      color: #A8A29E;
+      padding: 40px 24px;
+      text-align: center;
+      font-size: 0.85rem;
+    }
+
+    footer strong { color: #FFFFFF; }
+
+    /* DANI Floating Widget */
+    .dani-fab {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      z-index: 200;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: #1E1B18;
+      color: #FFFFFF;
+      border: 2px solid var(--accent);
+      padding: 8px 16px 8px 8px;
+      border-radius: 999px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+
+    .dani-fab img {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: #FFFFFF;
+      object-fit: cover;
+    }
+
+    .dani-drawer {
+      position: fixed;
+      bottom: 88px;
+      right: 24px;
+      width: 340px;
+      max-width: calc(100vw - 32px);
+      background: #FFFFFF;
+      border: 1px solid var(--border-light);
+      border-radius: 16px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
+      z-index: 201;
+      overflow: hidden;
+      display: none;
+    }
+
+    .dani-drawer.open { display: block; }
+
+    .dani-drawer-head {
+      background: #1E1B18;
+      color: #FFFFFF;
+      padding: 14px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .dani-drawer-head strong { color: var(--accent); }
+    .dani-close { background: none; border: none; color: #FFFFFF; font-size: 1.2rem; cursor: pointer; }
+
+    .dani-drawer-body { padding: 16px; font-size: 0.88rem; }
+    .dani-q-btn {
+      display: block;
+      width: 100%;
+      text-align: left;
+      background: #FAF9F6;
+      border: 1px solid var(--border-light);
+      padding: 10px 12px;
+      border-radius: 8px;
+      margin-bottom: 8px;
+      cursor: pointer;
+      font-weight: 600;
+      color: var(--text-dark);
+    }
+
+    .dani-q-btn:hover { border-color: var(--accent-dark); background: #FEF3C7; }
+
+    .dani-answer-box {
+      background: #EFF6FF;
+      border-left: 3px solid #0284C7;
+      padding: 10px 12px;
+      border-radius: 6px;
+      color: #0C4A6E;
+      margin-top: 8px;
+      display: none;
+    }
+
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+      .space-grid, .info-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="#" class="logo">둔산양식당 <span>10년 헤리티지</span></a>
+      <div class="nav-links">
+        <a href="#philosophy">브랜드 철학</a>
+        <a href="#menu">시그니처 메뉴</a>
+        <a href="#space">프라이빗 룸</a>
+        <a href="#info">오시는 길 · FAQ</a>
+        <a href="https://naver.me/5mI0Q3KR" target="_blank" class="nav-cta">네이버 예약하기</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <img src="./assets/YS_REAL_24_FRENCHRACK.jpg" alt="둔산양식당 시그니처 프렌치랙" class="hero-bg" />
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-badge">대전 서구 둔산동 · 10년 미식 헤리티지</div>
+      <h1>10개월 미만 어린 양의<br /><span>진짜 육즙</span>을 만나다</h1>
+      <p>
+        10년 전 호주 현지에서 맛본 어린 양의 풍미에 반해 시작된 둔산양식당.
+        재즈 LP 선율이 흐르는 프라이빗한 공간에서 전담 스태프가 직접 구워주는 최상의 프렌치랙을 경험하세요.
+      </p>
+      <div class="hero-actions">
+        <a href="https://naver.me/5mI0Q3KR" target="_blank" class="btn-primary">네이버 실시간 예약하기 ➔</a>
+        <a href="https://pf.kakao.com/_xlHBts/chat" target="_blank" class="btn-secondary">카카오톡 1:1 문의</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- 3 Principles -->
+  <section id="philosophy" class="section">
+    <div class="sec-kicker">THREE PRINCIPLES</div>
+    <h2 class="sec-title">둔산양식당의 타협 없는 3대 고집</h2>
+    <p class="sec-desc">‘고기는 정성이다’라는 신념으로 매일 원육을 직접 손질하고 가장 완벽한 온도로 대접합니다.</p>
+    <div class="grid-3">
+      <article class="card">
+        <div class="card-num">01 · 원육의 원칙</div>
+        <h3>10개월 미만 냉장 항공직송</h3>
+        <p>냉동육을 일절 배제하고, 생후 10개월 미만의 프리미엄 냉장 어린 양(Lamb) 원육만을 사용하여 특유의 잡내 없이 소고기 안심처럼 부드럽습니다.</p>
+      </article>
+      <article class="card">
+        <div class="card-num">02 · 그릴링의 원칙</div>
+        <h3>전담 스태프 1:1 참숯 구이</h3>
+        <p>화력이 강한 참숯 백탄 화로에서 숙련된 전담 스태프가 처음부터 끝까지 직접 구워, 가장 맛있는 미디엄 레어와 5분 레스팅으로 제공합니다.</p>
+      </article>
+      <article class="card">
+        <div class="card-num">03 · 페어링의 원칙</div>
+        <h3>10년 노하우 특제 쯔란</h3>
+        <p>10년간 자체 배합한 특제 쯔란과 히말라야 핑크솔트, 그리고 프렌치랙의 풍미를 극대화하는 레드 와인·하이볼 페어링을 제안합니다.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Signature Menu -->
+  <section id="menu" class="section section-dark">
+    <div class="section-dark-inner">
+      <div class="sec-kicker">SIGNATURE MENU</div>
+      <h2 class="sec-title">시그니처 메뉴 &amp; 페어링</h2>
+      <p class="sec-desc">둔산양식당을 처음 방문하신다면 꼭 경험하셔야 할 대표 미식 라인업입니다.</p>
+      <div class="grid-3">
+        <article class="menu-card">
+          <img src="./assets/YS_REAL_13_FRENCHRACK.jpg" alt="시그니처 프렌치랙" />
+          <div class="menu-body">
+            <div class="menu-price">32,000원</div>
+            <h3>시그니처 프렌치랙</h3>
+            <p>가장 부드럽고 담백한 최고급 갈비 부위. 5분간 레스팅하여 가둬둔 풍부한 육즙과 부드러운 식감이 일품입니다.</p>
+          </div>
+        </article>
+        <article class="menu-card">
+          <img src="./assets/YS_REAL_25_FRENCHRACK.jpg" alt="프리미엄 양갈비" />
+          <div class="menu-body">
+            <div class="menu-price">인기 대표 메뉴</div>
+            <h3>숙성 프리미엄 양갈비</h3>
+            <p>참숯 백탄의 은은한 훈연향이 배어든 정통 양갈비. 전담 스태프의 손길로 겉은 바삭하고 속은 촉촉하게 완성됩니다.</p>
+          </div>
+        </article>
+        <article class="menu-card">
+          <img src="./assets/YS_REAL_19_PAIRING.jpg" alt="와인 &amp; 하이볼 페어링" />
+          <div class="menu-body">
+            <div class="menu-price">추천 페어링 · 콜키지 가능</div>
+            <h3>레드 와인 &amp; 글렌피딕 하이볼</h3>
+            <p>양갈비의 풍미를 끌어올리는 엄선된 와인과 하이볼. 콜키지(와인/전통주 2만 원, 위스키 3만 원) 및 리델 잔을 지원합니다.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Space & Private Room -->
+  <section id="space" class="section">
+    <div class="sec-kicker">SPACE &amp; MOOD</div>
+    <h2 class="sec-title">재즈 LP가 흐르는 프라이빗 공간</h2>
+    <p class="sec-desc">비즈니스 접대, 소중한 기념일, 프라이빗한 회식을 위한 최적의 좌석이 준비되어 있습니다.</p>
+    <div class="space-grid">
+      <div class="space-card">
+        <img src="./assets/YS_REAL_01_ROOM_MEETING.jpg" alt="12인 단독 프라이빗 룸" />
+        <div class="space-body">
+          <h3>12인 단독 프라이빗 룸</h3>
+          <p>방해받지 않는 조용한 모임과 비즈니스 접대를 위한 독립 룸을 보유하고 있습니다. 최소 4인 이상 세트 주문 시 우선 배정됩니다.</p>
+        </div>
+      </div>
+      <div class="space-card">
+        <img src="./assets/YS_REAL_02_JAZZ_VIEW.jpg" alt="재즈 LP 카운터 바 &amp; 홀" />
+        <div class="space-body">
+          <h3>아늑한 카운터 바(16석) &amp; 홀(12석)</h3>
+          <p>클래식한 재즈 LP 선율이 흐르는 28석 규모의 아늑한 공간으로, 2030 데이트 커플과 미식가들에게 사랑받는 분위기입니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Info & FAQ -->
+  <section id="info" class="section" style="padding-top: 20px;">
+    <div class="info-grid">
+      <div class="card">
+        <div class="sec-kicker">LOCATION &amp; HOURS</div>
+        <h3 style="margin-bottom: 16px;">오시는 길 · 영업시간 · 주차</h3>
+        <p style="margin-bottom: 10px;"><strong>📍 주소:</strong> 대전 서구 둔산중로46번길 22, 2층 (시청역 2번 출구 도보 4분)</p>
+        <p style="margin-bottom: 10px;"><strong>📞 전화:</strong> 042-486-8883 (유선 연결: 16:00~23:00)</p>
+        <p style="margin-bottom: 10px;"><strong>⏰ 영업시간:</strong> 매일 17:00 ~ 23:00 (라스트오더 22:00 / 연중무휴)</p>
+        <p style="margin-bottom: 10px;"><strong>🚗 주차안내:</strong> 건물 자체 주차장 2시간 무료 지원 / 인근 공영주차장 주차권 지원</p>
+        <p><strong>👶 유아·반려동물:</strong> 아기의자 2개 구비(웰컴 키즈존) · 반려동물 야외 테라스석 케이지 지참 시 가능</p>
+      </div>
+
+      <div class="card">
+        <div class="sec-kicker">FREQUENTLY ASKED QUESTIONS</div>
+        <h3 style="margin-bottom: 8px;">자주 묻는 질문 (FAQ)</h3>
+        <div class="faq-item">
+          <div class="faq-q">Q. 양고기 특유의 잡내가 나지 않나요?</div>
+          <div class="faq-a">A. 10개월 미만 어린 양(Lamb) 냉장 원육만 사용하여 잡내가 전혀 없고 소고기 안심처럼 부드럽습니다.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Q. 직접 구워주시나요?</div>
+          <div class="faq-a">A. 네, 숙련된 직원이 참숯 화로에서 가장 맛있는 굽기로 100% 직접 구워드립니다.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Q. 룸 예약은 어떻게 하나요?</div>
+          <div class="faq-a">A. 네이버 플레이스 예약 시 ‘룸 요청’ 메모를 남겨주시거나 전화(042-486-8883) 주시면 우선 배정해 드립니다.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p><strong>둔산양식당</strong> | 대전 서구 둔산중로46번길 22, 2층 | 042-486-8883</p>
+    <p style="margin-top: 6px; font-size: 0.78rem;">AI-GEO Official Website Powered by <strong>DNA AI SUITE (투어 티 플레이스)</strong></p>
+  </footer>
+
+  <!-- DANI 24/7 AI Assistant Floating Widget -->
+  <button class="dani-fab" id="daniFab" aria-label="DANI AI 비서 열기">
+    <img src="./assets/dani-mascot.png" alt="AI 비서 DANI" />
+    <span>DANI 24시 비서 💙</span>
+  </button>
+
+  <div class="dani-drawer" id="daniDrawer">
+    <div class="dani-drawer-head">
+      <div><strong>DANI</strong> · 둔산양식당 안내 비서</div>
+      <button class="dani-close" id="daniClose">✕</button>
+    </div>
+    <div class="dani-drawer-body">
+      <p style="margin-bottom: 10px; color: #57534E;">안녕하세요! 둔산양식당 24시 AI 비서 <strong>DANI</strong>예요. 궁금한 점을 눌러보세요!</p>
+      <button class="dani-q-btn" data-ans="건물 자체 주차장 2시간 무료 지원되며, 만차 시 인근 노상 공영주차장 주차권을 지원해 드려요! 🚗">🚗 주차는 어디에 하나요?</button>
+      <button class="dani-q-btn" data-ans="12인 단독 프라이빗 룸이 준비되어 있어요. 4인 이상 세트 주문 시 우선 배정됩니다! 🥂">🥂 룸 예약이 가능한가요?</button>
+      <button class="dani-q-btn" data-ans="와인/전통주 병당 2만 원, 위스키 등 고도주 병당 3만 원이며 리델 와인잔과 칠링 버킷을 제공해 드려요! 🍷">🍷 콜키지 비용이 궁금해요</button>
+      <div class="dani-answer-box" id="daniAnswerBox"></div>
+      <div style="margin-top: 12px; display: flex; gap: 8px;">
+        <a href="https://naver.me/5mI0Q3KR" target="_blank" style="flex:1; text-align:center; background:#1E1B18; color:#F2C97D; padding:8px; border-radius:6px; text-decoration:none; font-weight:700; font-size:0.8rem;">네이버 예약</a>
+        <a href="https://pf.kakao.com/_xlHBts/chat" target="_blank" style="flex:1; text-align:center; background:#FEE500; color:#1E1B18; padding:8px; border-radius:6px; text-decoration:none; font-weight:700; font-size:0.8rem;">카톡 1:1 문의</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const fab = document.getElementById('daniFab');
+    const drawer = document.getElementById('daniDrawer');
+    const closeBtn = document.getElementById('daniClose');
+    const ansBox = document.getElementById('daniAnswerBox');
+
+    fab.addEventListener('click', () => drawer.classList.toggle('open'));
+    closeBtn.addEventListener('click', () => drawer.classList.remove('open'));
+
+    document.querySelectorAll('.dani-q-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        ansBox.textContent = btn.getAttribute('data-ans');
+        ansBox.style.display = 'block';
+      });
+    });
+  </script>
+</body>
+</html>
