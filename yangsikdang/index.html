@@ -486,7 +486,75 @@
       .nav-links { display: none; }
       .space-grid, .info-grid { grid-template-columns: 1fr; }
     }
+  
+    /* Premium Naver Booking & Action Buttons in DANI Widget */
+    .dani-actions-container {
+      margin-top: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .dani-btn-naver {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      background: linear-gradient(135deg, #03C75A 0%, #00B14A 100%);
+      color: #FFFFFF !important;
+      padding: 12px 16px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 0.94rem;
+      letter-spacing: -0.3px;
+      box-shadow: 0 4px 14px rgba(3, 199, 90, 0.35);
+      transition: all 0.2s ease;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+    .dani-btn-naver:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 18px rgba(3, 199, 90, 0.45);
+      background: linear-gradient(135deg, #02B14F 0%, #009E40 100%);
+    }
+    .dani-btn-naver .naver-icon-box {
+      width: 22px;
+      height: 22px;
+      background: #FFFFFF;
+      border-radius: 5px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .dani-btn-naver .naver-icon-box svg {
+      width: 13px;
+      height: 13px;
+      fill: #03C75A;
+    }
+    .dani-btn-tel {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      background: #FAF9F6;
+      border: 1.5px solid #E5E7EB;
+      color: #292524 !important;
+      padding: 10px 14px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.85rem;
+      letter-spacing: -0.2px;
+      transition: all 0.2s ease;
+    }
+    .dani-btn-tel:hover {
+      background: #F5F4F0;
+      border-color: #D6D3D1;
+      color: #1C1917 !important;
+    }
   </style>
+
 </head>
 <body>
 
@@ -516,8 +584,17 @@
         재즈 LP 선율이 흐르는 프라이빗한 공간에서 전담 스태프가 직접 구워주는 최상의 프렌치랙을 경험하세요.
       </p>
       <div class="hero-actions">
-        <a href="https://naver.me/5mI0Q3KR" target="_blank" class="btn-primary">네이버 실시간 예약하기 ➔</a>
-        <a href="tel:042-486-8883" class="btn-secondary">매장 전화 예약 (042-486-8883)</a>
+        <a href="https://naver.me/5mI0Q3KR" target="_blank" class="btn-primary" style="display:inline-flex; align-items:center; gap:9px; background:linear-gradient(135deg, #F2C97D 0%, #D4A853 100%); color:#141210; box-shadow:0 6px 20px rgba(242, 201, 125, 0.35);">
+          <span style="display:inline-flex; align-items:center; justify-content:center; width:22px; height:22px; background:#03C75A; border-radius:4px; box-shadow:0 2px 4px rgba(0,0,0,0.15);">
+            <svg width="13" height="13" viewBox="0 0 16 16" fill="white">
+              <path d="M9.8 8.6L6.2 3.4H3.4V12.6H6.2V7.4L9.8 12.6H12.6V3.4H9.8V8.6Z"/>
+            </svg>
+          </span>
+          <span>네이버 실시간 예약하기 ➔</span>
+        </a>
+        <a href="tel:042-486-8883" class="btn-secondary" style="display:inline-flex; align-items:center; gap:7px;">
+          <span>📞 매장 전화 (042-486-8883)</span>
+        </a>
       </div>
     </div>
   </header>
@@ -659,9 +736,19 @@
       <button class="dani-q-btn" data-ans="12인 단독 프라이빗 룸이 준비되어 있어요. 4인 이상 세트 주문 시 우선 배정됩니다! 🥂">🥂 룸 예약이 가능한가요?</button>
       <button class="dani-q-btn" data-ans="와인/전통주 병당 2만 원, 위스키 등 고도주 병당 3만 원이며 리델 와인잔과 칠링 버킷을 제공해 드려요! 🍷">🍷 콜키지 비용이 궁금해요</button>
       <div class="dani-answer-box" id="daniAnswerBox"></div>
-      <div style="margin-top: 12px; display: flex; gap: 8px;">
-        <a href="https://naver.me/5mI0Q3KR" target="_blank" style="flex:1; text-align:center; background:#1E1B18; color:#F2C97D; padding:8px; border-radius:6px; text-decoration:none; font-weight:700; font-size:0.8rem;">네이버 예약</a>
-        <a href="tel:042-486-8883" style="flex:1; text-align:center; background:#F2C97D; color:#1E1B18; padding:8px; border-radius:6px; text-decoration:none; font-weight:700; font-size:0.8rem;">전화 예약 / 문의 (042-486-8883)</a>
+      <div class="dani-actions-container">
+        <a href="https://naver.me/5mI0Q3KR" target="_blank" class="dani-btn-naver">
+          <div class="naver-icon-box">
+            <svg viewBox="0 0 16 16">
+              <path d="M9.8 8.6L6.2 3.4H3.4V12.6H6.2V7.4L9.8 12.6H12.6V3.4H9.8V8.6Z"/>
+            </svg>
+          </div>
+          <span>네이버 실시간 예약하기</span>
+          <span style="font-size: 0.8rem; opacity: 0.9; margin-left: 2px;">➔</span>
+        </a>
+        <a href="tel:042-486-8883" class="dani-btn-tel">
+          <span>📞 매장 전화 예약 (042-486-8883)</span>
+        </a>
       </div>
     </div>
   </div>
