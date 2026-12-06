@@ -1,0 +1,34 @@
+name: IndexNow Realtime Push Pipeline (Euratchacha Total Plumbing)
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'euratchacha/**'
+
+jobs:
+  indexnow:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Push updated URLs to IndexNow (Bing / Naver / Yandex)
+        run: |
+          curl -s -X POST "https://api.indexnow.org/indexnow" \
+            -H "Content-Type: application/json; charset=utf-8" \
+            -d '{
+              "host": "dnaai.co.kr",
+              "key": "d8a4f2c9e1b7403a9c5d8e2f1a6b4c7d",
+              "keyLocation": "https://dnaai.co.kr/euratchacha/d8a4f2c9e1b7403a9c5d8e2f1a6b4c7d.txt",
+              "urlList": [
+                "https://dnaai.co.kr/euratchacha/"
+              ]
+            }'
+          curl -s -X POST "https://searchadvisor.naver.com/indexnow" \
+            -H "Content-Type: application/json; charset=utf-8" \
+            -d '{
+              "host": "dnaai.co.kr",
+              "key": "d8a4f2c9e1b7403a9c5d8e2f1a6b4c7d",
+              "keyLocation": "https://dnaai.co.kr/euratchacha/d8a4f2c9e1b7403a9c5d8e2f1a6b4c7d.txt",
+              "urlList": [
+                "https://dnaai.co.kr/euratchacha/"
+              ]
+            }'
