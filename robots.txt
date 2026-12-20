@@ -1,41 +1,7 @@
-# DNA AI 슈트 (DNA AI SUIT) — Naver Search Advisor (Yeti) & Generative AI (GEO) Crawlers Policy
+# Root homepage (https://dnaai.co.kr/) has been retired (HTTP 404 for search de-indexing).
+# Keep root crawlable so search engines observe 404 and drop stale root index entries.
 User-agent: *
 Allow: /
-
-# Naver Search Robot
-User-agent: Yeti
-Allow: /
-
-# Google Search & Google AI Overviews / Gemini
-User-agent: Googlebot
-Allow: /
-
-User-agent: Google-Extended
-Allow: /
-
-# OpenAI ChatGPT Search & Retrieval
-User-agent: OAI-SearchBot
-Allow: /
-
-User-agent: ChatGPT-User
-Allow: /
-
-User-agent: GPTBot
-Allow: /
-
-# Perplexity AI
-User-agent: PerplexityBot
-Allow: /
-
-# Anthropic Claude
-User-agent: ClaudeBot
-Allow: /
-
-User-agent: Claude-Web
-Allow: /
-
-# Microsoft Bing (Copilot & ChatGPT Index Partner)
-User-agent: Bingbot
-Allow: /
+Disallow: /dna-ai-dashboard/
 
 Sitemap: https://dnaai.co.kr/sitemap.xml
